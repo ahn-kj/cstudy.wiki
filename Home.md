@@ -19,7 +19,7 @@
 cc hello.c -o helloMyName
 ```
 
-**소스**
+**코드**
 ```c
 #include <stdio.h>
 int main(int argc, char ** argv) {
@@ -45,7 +45,7 @@ int main(int argc, char ** argv) {
 프로그램은 다음 사항을 만족한다.
 
 * 결과 파일 이름: drawTriangle
-* 입력 / 출력 예시
+* 실행결과
 ```bash
 ./drawTriangle 3 --> 높이 3 인 삼각형 출력. 삼각형의 문자열은 * 
 ./drawTriangle --> 높이 5 의 삼각형 출력. 삼각형의 문자열은 * 
