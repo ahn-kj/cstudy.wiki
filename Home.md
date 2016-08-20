@@ -9,7 +9,8 @@
 프로그램은 다음 사항을 만족해야 한다.
 
 * 결과 파일 이름 : helloMyName → 컴파일 시에 옵션으로 설정한다.
-* 입력 / 출력
+* 실행결과
+<img src="https://drive.google.com/open?id=0B9NYObI0Cn-wQlVmWEttYm00MjQ">
 
 ```bash
 ./helloMyName egodev → Hello, egodev.
