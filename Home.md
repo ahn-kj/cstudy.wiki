@@ -179,7 +179,7 @@ int main(int argc, char** argv) {
     arr_number[i] = tmp;
   }
 
-  // shuffle한 배열의 앞에서부터 3개의 숫자를 정답으로 선택
+  // shuffle한 배열의 앞에서부터 size 만큼의 숫자를 정답으로 선택
   int arr_collect_answer[size];
   for (int i = 0; i < size; i++) {
     arr_collect_answer[i] = arr_number[i];
