@@ -24,6 +24,7 @@
 ./helloMyName → Hello, World!
 ```
 
+## 결과 1.
 ```bash
 gcc hello.c -o helloMyName
 ```
