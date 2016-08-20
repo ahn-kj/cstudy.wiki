@@ -10,7 +10,8 @@
 
 * 결과 파일 이름 : helloMyName → 컴파일 시에 옵션으로 설정한다.
 * 실행결과
-<img src="https://googledrive.com/host/0B0Hb6p6B_LC5VU5paTNod2xvcFE/egodev/cstudy/hello.png" width="150"/>
+
+<img src="https://googledrive.com/host/0B0Hb6p6B_LC5VU5paTNod2xvcFE/egodev/cstudy/hello.png" width="400"/>
 
 ## 결과 1.
 **실행명령어**
