@@ -24,6 +24,10 @@
 ./helloMyName → Hello, World!
 ```
 
+```bash
+gcc hello.c -o helloMyName
+```
+
 ```c
 #include <stdio.h>
 int main(int argc, char ** argv) {
