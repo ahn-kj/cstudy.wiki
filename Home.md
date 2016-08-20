@@ -45,15 +45,16 @@ int main(int argc, char ** argv) {
 }
 ```
 
-실습 2. 삼각형 그리기
+## 실습 2. 삼각형 그리기
 
 프로그램은 다음 사항을 만족한다.
 
-결과 파일 이름: drawTriangle
-입력 / 출력: 
-
+* 결과 파일 이름: drawTriangle
+* 입력 / 출력: 
 ```bash
 ./drawTriangle 3 --> 높이 3 인 삼각형 출력. 삼각형의 문자열은 * 
 ```
-![](https://googledrive.com/host/0B0Hb6p6B_LC5VU5paTNod2xvcFE/egodev/cstudy/triangle.png)
+
+<img src="https://googledrive.com/host/0B0Hb6p6B_LC5VU5paTNod2xvcFE/egodev/cstudy/triangle.png" width="20px" />
+
 
