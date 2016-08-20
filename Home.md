@@ -55,6 +55,6 @@ int main(int argc, char ** argv) {
 ./drawTriangle 3 --> 높이 3 인 삼각형 출력. 삼각형의 문자열은 * 
 ```
 
-<img src="https://googledrive.com/host/0B0Hb6p6B_LC5VU5paTNod2xvcFE/egodev/cstudy/triangle.png" width="20px" />
+<img src="https://googledrive.com/host/0B0Hb6p6B_LC5VU5paTNod2xvcFE/egodev/cstudy/triangle.png" width="70px" />
 
 
