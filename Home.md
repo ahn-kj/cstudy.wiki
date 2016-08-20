@@ -25,10 +25,12 @@
 ```
 
 ## 결과 1.
+실행명령어
 ```bash
 gcc hello.c -o helloMyName
 ```
 
+소스
 ```c
 #include <stdio.h>
 int main(int argc, char ** argv) {
