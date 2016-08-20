@@ -17,7 +17,7 @@
 ./helloMyName --> Hello, World!
 
 ```
-<img src="https://googledrive.com/host/0B0Hb6p6B_LC5VU5paTNod2xvcFE/egodev/cstudy/hello.png" width="260"/>
+<img src="https://googledrive.com/host/0B0Hb6p6B_LC5VU5paTNod2xvcFE/egodev/cstudy/hello.png" width="270"/>
 
 ## 결과 1.
 **실행명령어**
