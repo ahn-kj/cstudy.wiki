@@ -20,7 +20,7 @@
 ## 결과 1.
 **실행명령어**
 ```bash
-gcc hello.c -o helloMyName
+cc hello.c -o helloMyName
 ```
 
 **소스**
