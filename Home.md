@@ -11,6 +11,12 @@
 * 결과 파일 이름 : helloMyName → 컴파일 시에 옵션으로 설정한다.
 * 실행결과
 
+```bash
+./helloMyName egodev --> Hello, egodev
+./helloMyName $문자열 --> Hello, $문자열
+./helloMyName --> Hello, World!
+
+```
 <img src="https://googledrive.com/host/0B0Hb6p6B_LC5VU5paTNod2xvcFE/egodev/cstudy/hello.png" width="500"/>
 
 ## 결과 1.
@@ -51,7 +57,7 @@ int main(int argc, char ** argv) {
 ./drawTriangle --> 높이 5 의 삼각형 출력. 삼각형의 문자열은 * 
 ```
 
-<img src="https://googledrive.com/host/0B0Hb6p6B_LC5VU5paTNod2xvcFE/egodev/cstudy/triangle.png" width="70px" />
+<img src="https://googledrive.com/host/0B0Hb6p6B_LC5VU5paTNod2xvcFE/egodev/cstudy/triangle.png" width="500px" />
 
 ## 결과 2.
 
