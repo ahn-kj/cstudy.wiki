@@ -65,7 +65,7 @@ int main(int argc, char** argv) {
 #include <stdio.h>
 #include <stdlib.h>
 
-/**
+/*
 문제 : 입력받은 값을 높이로 하는 삼각형그리기
 
 예: 높이가 5일 경우
