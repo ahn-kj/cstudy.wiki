@@ -131,7 +131,7 @@ int main(int argc, char** argv) {
 * 입력/출력 예시
 
 ```bash
-./baseball 3 --> 3자리의 난수 생성, 기본값은 3, 중복 숫자는 없음. 자리수는 최소 3 이상 9(중복이 없어야하므로)이하이다.
+./baseball 3 --> 입력된 자리수의 난수 생성, 미입력하면 3자리, 중복 없음, 3 <= 자리수 <=9(중복이 없어야하므로)
 > 숫자 3자리를 맞추세요. --> 사용자 입력 대기
 사용자 입력: 327
 > 1S 2B
@@ -139,7 +139,7 @@ int main(int argc, char** argv) {
 > 이겼어요! 도전회수 X회
 ```
 
-<img src="https://googledrive.com/host/0B0Hb6p6B_LC5VU5paTNod2xvcFE/egodev/cstudy/baseball.png" width="220px" 
+<img src="https://googledrive.com/host/0B0Hb6p6B_LC5VU5paTNod2xvcFE/egodev/cstudy/baseball.png" width="220px">
 
 ## 결과 3.
 
