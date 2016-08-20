@@ -131,13 +131,15 @@ int main(int argc, char** argv) {
 * 입력/출력 예시
 
 ```bash
-./baseball 3 --> 3자리의 난수 생성, 기본값은 3, 중복 숫자는 없는 것으로 한다. 최대 자릿수는 9(중복이 없어야하므로) 이다.
+./baseball 3 --> 3자리의 난수 생성, 기본값은 3, 중복 숫자는 없음. 자리수는 최소 3 이상 9(중복이 없어야하므로)이하이다.
 > 숫자 3자리를 맞추세요. --> 사용자 입력 대기
-사용자 입력 327
+사용자 입력: 327
 > 1S 2B
 // 정답 맞춘 경우
-> 이겼어요!
+> 이겼어요! 도전회수 X회
 ```
+
+<img src="https://googledrive.com/host/0B0Hb6p6B_LC5VU5paTNod2xvcFE/egodev/cstudy/baseball.png" width="220px" 
 
 ## 결과 3.
 
@@ -198,11 +200,11 @@ int main(int argc, char** argv) {
     try_count++;
 
     for(int i = 0; i < size; i++) {
-      // strike 카운트
       /*
        char 타입에서 아스키코드 '0'의 값을 빼면 정수값과 동일해진다
        예. '1' - '0' = 49 - 48 = 1
       */
+      // strike 카운트
       if(arr_collect_answer[i] == (arr_input_number[i] - '0')) {
         strike++;
       } else {
