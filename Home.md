@@ -164,4 +164,5 @@ int main(int argc, char** argv){
   printf("%d 와 %d 의 최대 공약수는 %d 입니다.\n", x, y, getGcd(x,y));
 }
 ```
-main.c 코드에 수정없이 프로그램이 완성될 수 있도록 GCD.h 파일과 GCD.c 파일을 작성하는 것이 미션.
+main.c 코드에 수정없이 프로그램이 정상 동작할 수 있도록 GCD.h 파일과 GCD.c 파일을 작성하는 것이 미션.
+또 분리된 소스코드를 합쳐 컴파일하는 것이 미션.
