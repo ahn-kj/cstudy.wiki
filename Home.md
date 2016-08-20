@@ -10,3 +10,19 @@
 ## [MIT C 강의](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-087-practical-programming-in-c-january-iap-2010/lecture-notes/)
 
 [Lecture 1](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-087-practical-programming-in-c-january-iap-2010/lecture-notes/MIT6_087IAP10_lec01.pdf)
+
+## 실습 1. Main 함수 parameter 사용해보기
+
+프로그램은 다음 사항을 만족해야 한다.
+
+* 결과 파일 이름 : helloMyName → 컴파일에서 생성해볼것
+* 입력 / 출력
+
+```bash
+./helloMyName egodev → Hello, egodev.
+./helloMyName $문자열 → Hello, $문자열.
+./helloMyName → Hello, World!
+```
+
+
+
