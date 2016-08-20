@@ -57,4 +57,20 @@ int main(int argc, char ** argv) {
 
 <img src="https://googledrive.com/host/0B0Hb6p6B_LC5VU5paTNod2xvcFE/egodev/cstudy/triangle.png" width="70px" />
 
+## 실습 3. 숫자 야구 게임 만들기
 
+* 대화형 프로그램 방법을 익힌다.
+* 사용자의 입력을 받는 방법을 익힌다.
+
+프로그램은 다음 사항을 만족한다.
+* 결과 파일 이름: baseball
+* 입력/출력 예시
+
+```bash
+./baseball 3 --> 3자리의 난수 생성
+> 숫자 3자리를 맞추세요. --> 사용자 입력 대기
+사용자 입력 327
+> 1S 2B
+// 정답 맞춘 경우
+> 이겼어요!
+```
