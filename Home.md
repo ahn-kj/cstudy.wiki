@@ -153,7 +153,7 @@ int main(int argc, char** argv) {
 
 int main(int argc, char** argv){
   if(argc < 2){
-    printf("자연수 2 개를 파라미터로 입력하세요.");
+    printf("자연수 2 개를 파라미터로 입력하세요.\n");
     return 0;
   }
 
