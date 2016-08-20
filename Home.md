@@ -57,6 +57,67 @@ int main(int argc, char ** argv) {
 
 <img src="https://googledrive.com/host/0B0Hb6p6B_LC5VU5paTNod2xvcFE/egodev/cstudy/triangle.png" width="70px" />
 
+## 결과 2.
+
+```c
+#include <stdio.h>
+#include <stdlib.h>
+
+/**
+문제 : 입력받은 값을 높이로 하는 삼각형그리기
+
+예: 높이가 5일 경우
+1: ____*
+2: ___*_*
+3: __*_*_*
+4: _*_*_*_*
+5: *_*_*_*_*
+
+이등변삼각형으로 그려야 하므로 각 행마다 공백을 출력해야 한다.
+입력받은 높이를 x라고 한다면, 각 행의 공백 길이는 (x - 현재 행)이 된다.
+각 행의 "*" 출력 개수는 각 행의 값과 동일하다. (예: 2번째 행인 경우 "*" 2개 출력)
+그리고 이등변삼각형 그리기에서 "*" 문자열 뒤에는 반드시 공백이므로 "* "를 하나의 단위로 생각한다면,
+의사코드는 다음과 같다.
+
+// x는 높이
+for(int i = 1; i <= x; i++) {
+  // 공백 출력
+  for(int j = 0; j < (x - i); j++){
+    printf(" ");
+  }
+  // "* "  출력
+  for(int k = 0; k < i; k++ ){
+    printf("* ");
+  }
+}
+*/
+int main(int argc, char** argv) {
+  // 기본값은 5로 설정
+  int height = 5;
+
+  // 입력받은 파라미터가 있다면 그 값을 int로 변환
+  if(argc > 1) {
+    height = atoi(argv[1]);
+  }
+
+  for(int i = 1; i <= height; i++) {
+    // 공백 출력
+    for(int j = 0; j < height - i; j++) {
+      printf(" ");
+    }
+
+    // "* " 출력
+    for(int j = 0; j < i; j++) {
+      printf("* ");
+    }
+
+    printf("\n");
+  }
+
+  return 0;
+}
+```
+
 ## 실습 3. 숫자 야구 게임 만들기
 
 * 대화형 프로그램 방법을 익힌다.
