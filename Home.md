@@ -94,7 +94,7 @@ for(int i = 1; i <= x; i++) {
 }
 */
 int main(int argc, char** argv) {
-  // 기본값은 5로 설정
+  // 기본값 5
   int height = 5;
 
   // 입력받은 파라미터가 있다면 그 값을 int로 변환
