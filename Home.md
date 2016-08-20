@@ -139,7 +139,7 @@ int main(int argc, char** argv) {
 > 이겼어요! 도전회수 X회
 ```
 
-<img src="https://googledrive.com/host/0B0Hb6p6B_LC5VU5paTNod2xvcFE/egodev/cstudy/baseball.png" width="220px">
+<img src="https://googledrive.com/host/0B0Hb6p6B_LC5VU5paTNod2xvcFE/egodev/cstudy/baseball.png" width="400px">
 
 ## 결과 3.
 
