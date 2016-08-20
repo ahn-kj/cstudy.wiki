@@ -137,3 +137,31 @@ int main(int argc, char** argv) {
 // 정답 맞춘 경우
 > 이겼어요!
 ```
+
+## 실습 4. 최대공약수 구하는 함수 작성
+** 실습목표 **
+
+* C 언어에서 함수 작성 방법을 익힌다.
+* 소스코드를 분리하여 컴파일 하는 방법을 익힌다.
+
+프로그램의 main.c 코드는 다음과 같다.
+
+```c
+#include <stdio.h>
+#include <stdlib.h>
+#include "GCD.h"
+
+int main(int argc, char** argv){
+  if(argc < 2){
+    printf("자연수 2 개를 파라미터로 입력하세요.");
+    return 0;
+  }
+
+  int x = atoi(argv[1]);
+  int y = atoi(argv[2]);
+
+  // GCD.h 에 정의 된 getGcd() 함수를 호출하여 화면에 출력한다.
+  printf("%d 와 %d 의 최대 공약수는 %d 입니다.\n", x, y, getGcd(x,y));
+}
+```
+main.c 코드에 수정없이 프로그램이 완성될 수 있도록 GCD.h 파일과 GCD.c 파일을 작성하는 것이 미션.
