@@ -199,6 +199,7 @@ int main(int argc, char** argv) {
 
     for(int i = 0; i < size; i++) {
       // strike 카운트
+      // char 타입의 변수에서 '0'를 빼면 int 타입으로 변환됨
       if(arr_collect_answer[i] == (arr_input_number[i] - '0')) {
         strike++;
       } else {
