@@ -139,6 +139,96 @@ int main(int argc, char** argv) {
 > 이겼어요!
 ```
 
+## 결과 3.
+
+```c
+#include <stdio.h>
+#include <stdlib.h>
+#include <sys/time.h>
+
+int main(int argc, char** argv) {
+  int size = 3;
+
+  // 입력받은 값을 int로 변환
+  if(argc > 1) {
+    size = atoi(argv[1]);
+
+    // 입력된 값의 범위 체크
+    if(size < 3 || size > 9) {
+      printf("3 이상 9 이하의 숫자만 입력 가능합니다.\n");
+      return 0;
+    }
+  }
+
+  /*
+  매우 짧은 간격으로 난수를 생성하여도 수가 반복되지 않도록
+  마이크로초 단위 시간을 리턴하는 gettimeofday()를 사용하여 시드 설정
+  */
+  struct timeval mytime;
+  gettimeofday(&mytime, NULL);
+  // 랜덤 함수의 시드를 설정
+  srand(mytime.tv_usec);
+
+  // 1 ~ 9까지의 수를 가진 배열을 shuffle 시킴
+  int arr_number[9] = {1, 2, 3, 4, 5, 6, 7, 8, 9};
+  int length = sizeof(arr_number) / sizeof(int);
+  for(int i = 0; i < length - 1; i++) {
+    int j = i + rand() / (RAND_MAX / ( length - i) + 1);
+    int tmp = arr_number[j];
+    arr_number[j] = arr_number[i];
+    arr_number[i] = tmp;
+  }
+
+  // shuffle한 배열의 앞에서부터 3개의 숫자를 정답으로 선택
+  int arr_collect_answer[size];
+  for (int i = 0; i < size; i++) {
+    arr_collect_answer[i] = arr_number[i];
+  }
+
+  char arr_input_number[size];
+  typedef enum {false, true} bool;
+  bool is_collect = false;
+
+  int strike = 0, ball = 0, try_count = 0;
+  do {
+    printf("숫자 %d자리를 맞추세요.\n", size);
+    printf("사용자 입력:");
+    scanf("%s", arr_input_number);
+    strike = 0, ball = 0;
+    try_count++;
+
+    for(int i = 0; i < size; i++) {
+      // strike 카운트
+      if(arr_collect_answer[i] == (arr_input_number[i] - '0')) {
+        strike++;
+      } else {
+        // ball 카운트
+        for(int j = 0; j < size; j++) {
+          if(arr_collect_answer[i] == (arr_input_number[j] - '0')) {
+            ball++;
+          }
+        }
+      }
+    }
+
+    // 3 strike일 경우 게임 종료
+    if(strike == size) {
+      is_collect = true;
+      printf("이겼어요! 도전회수 %d회\n", try_count);
+      break;
+    } else {
+      if(strike > 0) printf("%dS ", strike);
+      if(ball > 0) printf("%dB", ball);
+      if(strike == 0 && ball == 0) printf("OUT!");
+
+      printf("\n");
+    }
+  } while (!is_collect);
+
+  return 0;
+}
+```
+
 ## 실습 4. 최대공약수 구하는 함수 작성
 ** 실습목표 **
 
