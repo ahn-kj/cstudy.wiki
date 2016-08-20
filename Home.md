@@ -199,7 +199,10 @@ int main(int argc, char** argv) {
 
     for(int i = 0; i < size; i++) {
       // strike 카운트
-      // char 타입의 변수에서 '0'를 빼면 int 타입으로 변환됨
+      /*
+       char 타입에서 아스키코드 '0'의 값을 빼면 정수값과 동일해진다
+       예. '1' - '0' = 49 - 48 = 1
+      */
       if(arr_collect_answer[i] == (arr_input_number[i] - '0')) {
         strike++;
       } else {
