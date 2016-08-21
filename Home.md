@@ -347,6 +347,19 @@ int getGcd(int x, int y) {
 
 ```
 
+## 결과 5.
+
+**에러리스트**
+
+```bash
+egodev:c$ cc contact_manager.c
+contact_manager.c:10:17: warning: format specifies type 'char *' but the argument has type 'int'
+      [-Wformat]
+    scanf("%s", job);
+           ~~   ^~~
+1 warning generated.
+```
+
 ## 허프만 압축 프로그램 작성
 
 * 무손실 압축 알고리즘 중 허프만 알고리즘을 익힌다.
