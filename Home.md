@@ -264,6 +264,55 @@ int main(int argc, char** argv){
 main.c 코드에 수정없이 프로그램이 정상 동작할 수 있도록 GCD.h 파일과 GCD.c 파일을 작성하는 것이 미션.
 또 분리된 소스코드를 합쳐 컴파일하는 것이 미션.
 
+## 결과 4.
+
+**컴파일 및 결과화면**
+
+<img src="https://googledrive.com/host/0B0Hb6p6B_LC5VU5paTNod2xvcFE/egodev/cstudy/gcd.png" width="320px">
+
+
+**GCD.h**
+```c
+int getGcd(int x, int y);
+```
+
+**GCD.c**
+```c
+#include <stdio.h>
+
+int euclidea(int b, int s) {
+  int remainder = b%s;
+  if(remainder == 0) {
+    return s;
+  } else {
+    return euclidea(s, b%s);
+  }
+}
+
+int getGcd(int x, int y) {
+  int bigger_number = (x > y) ? x : y;
+  int smaller_number  = (x > y) ? y : x;
+
+  /*
+  최대 공약수를 구하는 알고리즘인 유클리드 호제법을 구현한다.
+
+  입력받은 x, y에서 x > y라고 가정한다.
+  x(피제수)를 y(제수)로 나눴을 때 나머지가 있다면, y(피제수)를 그 나머지(제수)로 나눈다.
+  나머지가 0이 될 때까지 위의 작업을 반복한다.
+
+  예. 78696과 19332의 최대공약수는 36
+    78696%19332 = 1368
+    19332%1368 ＝ 180
+    1368%180 ＝ 108
+    180%108 ＝ 72
+    108%72 ＝ 36
+    72%36 ＝ 0
+  */
+
+  return euclidea(x, y);
+}
+```
+
 ## 실습 5. Linked List 로 구현하는 전화번호 등록 시스템
 
 * 파일 입출력을 배운다.(메모리값을 그대로 파일로 출력)
