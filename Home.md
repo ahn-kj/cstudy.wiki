@@ -268,7 +268,7 @@ main.c 코드에 수정없이 프로그램이 정상 동작할 수 있도록 GCD
 
 **컴파일 및 결과화면**
 
-<img src="https://googledrive.com/host/0B0Hb6p6B_LC5VU5paTNod2xvcFE/egodev/cstudy/gcd.png" width="320px">
+<img src="https://googledrive.com/host/0B0Hb6p6B_LC5VU5paTNod2xvcFE/egodev/cstudy/gcd.png" width="380px">
 
 
 **GCD.h**
