@@ -148,6 +148,10 @@ int main(int argc, char** argv) {
 #include <stdlib.h>
 #include <sys/time.h>
 
+typedef int bool;
+#define true 1;
+#define false 0;
+
 int main(int argc, char** argv) {
   int size = 3;
 
@@ -188,7 +192,6 @@ int main(int argc, char** argv) {
   }
 
   char arr_input_number[size];
-  typedef enum {false, true} bool;
   bool is_collect = false;
 
   int strike = 0, ball = 0, try_count = 0;
