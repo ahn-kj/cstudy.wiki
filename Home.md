@@ -564,9 +564,13 @@ contact_manager.c:10:17: warning: format specifies type 'char *' but the argumen
 1 warning generated.
 ```
 
-## 허프만 압축 프로그램 작성
+## 실습 6. 허프만 압축 프로그램 작성
+
+**실습목적**
 
 * 무손실 압축 알고리즘 중 허프만 알고리즘을 익힌다.
 * 포인터 사용방법에 익숙해진다.
 * 파일 입출력에 익숙해진다.
+
+프로그램은 다음 사항을 만족한다.
 
