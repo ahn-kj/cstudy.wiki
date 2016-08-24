@@ -564,6 +564,8 @@ contact_manager.c:10:17: warning: format specifies type 'char *' but the argumen
 1 warning generated.
 ```
 
+scanf("%s", <font color="red">&</font>job);
+
 ## 허프만 압축 프로그램 작성
 
 * 무손실 압축 알고리즘 중 허프만 알고리즘을 익힌다.
