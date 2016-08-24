@@ -564,7 +564,7 @@ contact_manager.c:10:17: warning: format specifies type 'char *' but the argumen
 1 warning generated.
 ```
 
-scanf("%s", <font color="red">&</font>job);
+scanf("%s", <font color='red'>&</font>job);
 
 ## 허프만 압축 프로그램 작성
 
