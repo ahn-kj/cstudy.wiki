@@ -331,28 +331,208 @@ int getGcd(int x, int y) {
 ```bash
 작업을 선택하세요: 1 등록 2 조회 3 삭제 4 전체 출력 5 종료
 입력: 1
-등록할 이름을 입력하세요
+등록할 이름을 입력해 주세요.
 이름: ahn
-전화번호를 입력하세요.
+전화번호를 입력해 주세요.
 전화번호: 01012345678
 등록되었습니다.
 
-작업을 선택하세요. 1) 등록, 2) 조회 3) 삭제 4) 작업종료
+작업을 선택하세요: 1 등록 2 조회 3 삭제 4 전체 출력 5 종료
 입력: 2
-조회할 이름을 입력하세요
+조회할 이름을 입력해 주세요.
 이름: ahn
 전화번호는 01012345678 입니다.
 
-
-작업을 선택하세요. 1) 등록, 2) 조회 3) 삭제 4) 작업종료
+작업을 선택하세요: 1 등록 2 조회 3 삭제 4 전체 출력 5 종료
 입력: 3
-삭제할 이름을 입력하세요
+삭제할 이름을 입력해 주세요.
 이름: ahn
 삭제되었습니다.
-
 ```
 
 ## 결과 5.
+
+**코드**
+```c
+#include <stdio.h>
+#include <string.h>
+#include <stdlib.h>
+
+typedef int bool;
+#define true 1;
+#define false 0;
+
+typedef struct contact {
+  char name[40];
+  char tel[12];
+  struct contact* next_contact;
+} CONTACT;
+
+void add_contact(CONTACT* contact);
+CONTACT* get_contact(char* name);
+int del_contact(char* name);
+void print_contact_list();
+
+CONTACT* head_contact = NULL;
+CONTACT* tail_contact = NULL;
+
+int main(int argc, char** argv) {
+  char job;
+
+  do {
+    printf("작업을 선택하세요: 1 등록 2 조회 3 삭제 4 전체 출력 5 종료\n입력: ");
+    scanf("%c", &job);
+    fseek(stdin,0,SEEK_END);
+
+    if(job == '1') {
+      printf("등록할 이름을 입력해 주세요.\n이름: ");
+
+      // CONTACT의 사이즈만큼 메모리를 할당하고, 그 메모리 주소를 포인터 변수에 저장.
+      // alloc()을 사용할 경우 메모리 초기화 필요하나, calloc()는 초기화까지 해줌.
+      CONTACT* contact = (CONTACT*) calloc(1, sizeof(CONTACT));
+
+      scanf("%s", contact->name);
+      fseek(stdin,0,SEEK_END);
+      printf("전화번호를 입력해 주세요.\n전화번호: ");
+      scanf("%s", contact->tel);
+      fseek(stdin,0,SEEK_END);
+      contact->next_contact = NULL;
+
+      add_contact(contact);
+      printf("등록되었습니다.\n\n");
+    } else if(job == '2') {
+      char name[40] = {0};
+      printf("조회할 이름을 입력해 주세요.\n이름: ");
+      scanf("%s", name);
+      fseek(stdin,0,SEEK_END);
+
+      CONTACT* contact = get_contact(name);
+
+      if(contact == NULL) {
+        printf("검색 결과가 없습니다.\n\n");
+      } else {
+        printf("전화번호는 %s 입니다.\n\n", contact->tel);
+      }
+    } else if(job == '3') {
+      char name[40] = {0};
+      printf("삭제할 이름을 입력해 주세요.\n이름: ");
+      scanf("%s", name);
+      fseek(stdin,0,SEEK_END);
+
+      int result = del_contact(name);
+
+      if(result == 0) {
+        printf("삭제되었습니다.\n\n");
+      } else {
+        printf("삭제될 데이터가 없습니다.\n\n");
+      }
+    } else if(job == '4')  {
+      print_contact_list();
+    } else if(job == '5')  {
+      printf("작업이 종료되었습니다.\n");
+      break;
+    }
+  } while(1);
+
+  return 0;
+}
+
+void add_contact(CONTACT* contact) {
+  // 최초 데이터 등록
+  if(head_contact == NULL) {
+    head_contact = contact;
+  } else {
+    // tail_contact->next_contact 새로 등록된 contact 저장
+    tail_contact->next_contact = contact;
+  }
+
+  // 새로 등록된 contact를 tail_contact로 저장
+  tail_contact = contact;
+}
+
+CONTACT* get_contact(char* name) {
+  // head_contact가 NULL인 경우 검색할 데이터가 없으므로 바로 리턴
+  if(head_contact == NULL) {
+    return NULL;
+  }
+
+  CONTACT* current_contact = head_contact;
+
+  // head_contact에서 검색되었을 경우, head_contact 리턴
+  if(strcmp(current_contact->name, name) == 0) {
+    return current_contact;
+  }
+
+  while(current_contact != tail_contact) {
+    current_contact = current_contact->next_contact;
+
+    // 같은 이름이 검색되면, 해당 contact를 리턴
+    if(strcmp(current_contact->name, name) == 0) {
+      return current_contact;
+    }
+  }
+
+  return NULL;
+}
+
+int del_contact(char* name) {
+  if(head_contact == NULL) {
+    return 1;
+  }
+
+  CONTACT* prev_contact = NULL;
+  CONTACT* current_contact = head_contact;
+
+  // head_contact를 삭제할 경우,
+  // 다음 contact를 head_contact로 저장
+  if(strcmp(current_contact->name, name) == 0) {
+    head_contact = current_contact->next_contact;
+    free(current_contact);
+  }
+
+  while(current_contact != tail_contact) {
+    prev_contact = current_contact;
+    current_contact = current_contact->next_contact;
+
+    if(strcmp(current_contact->name, name) == 0) {
+      // tail_contact를 삭제할 경우,
+      // 이전 contact를 tail_contact로 저장하고 next_contact를 NULL로 만듬
+      if(current_contact == tail_contact) {
+        tail_contact = prev_contact;
+        tail_contact->next_contact = NULL;
+        free(current_contact);
+        break;
+      } else {
+        // 처음이나 끝이 아닌 contact를 삭제할 경우,
+        // 삭제할 contact의 next_contact를 이전 contact의 next_contact에 저장
+        prev_contact->next_contact = current_contact->next_contact;
+        free(current_contact);
+        current_contact = prev_contact;
+      }
+    }
+  }
+
+  return 0;
+}
+
+void print_contact_list() {
+  if(head_contact == NULL) {
+    printf("등록된 데이터가 없습니다.\n");
+    return;
+  }
+
+  int line_number = 1;
+  CONTACT* current_contact = head_contact;
+
+  printf("%d. 이름: %s, 전화번호: %s\n", line_number, current_contact->name, current_contact->tel);
+
+  while(current_contact != tail_contact) {
+    line_number++;
+    current_contact = current_contact->next_contact;
+    printf("%d. 이름: %s, 전화번호: %s\n", line_number, current_contact->name, current_contact->tel);
+  }
+}
+```
 
 **에러리스트**
 
