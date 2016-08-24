@@ -15,15 +15,18 @@
 ./helloMyName egodev --> Hello, egodev
 ./helloMyName $문자열 --> Hello, $문자열
 ./helloMyName --> Hello, World!
-
 ```
-<img src="https://googledrive.com/host/0B0Hb6p6B_LC5VU5paTNod2xvcFE/egodev/cstudy/hello.png" width="270"/>
 
 ## 결과 1.
 **컴파일**
+
 ```bash
 cc hello.c -o helloMyName
 ```
+
+**결과화면**
+
+<img src="https://googledrive.com/host/0B0Hb6p6B_LC5VU5paTNod2xvcFE/egodev/cstudy/hello.png" width="270"/>
 
 **코드**
 ```c
@@ -57,9 +60,13 @@ int main(int argc, char** argv) {
 ./drawTriangle --> 높이 5 의 삼각형 출력. 삼각형의 문자열은 * 
 ```
 
+## 결과 2.
+
+**결과화면**
+
 <img src="https://googledrive.com/host/0B0Hb6p6B_LC5VU5paTNod2xvcFE/egodev/cstudy/triangle.png" width="220px" />
 
-## 결과 2.
+**코드**
 
 ```c
 #include <stdio.h>
@@ -139,10 +146,13 @@ int main(int argc, char** argv) {
 > 이겼어요! 도전회수 X회
 ```
 
-<img src="https://googledrive.com/host/0B0Hb6p6B_LC5VU5paTNod2xvcFE/egodev/cstudy/baseball.png" width="320px">
-
 ## 결과 3.
 
+**결과화면**
+
+<img src="https://googledrive.com/host/0B0Hb6p6B_LC5VU5paTNod2xvcFE/egodev/cstudy/baseball.png" width="320px">
+
+**코드**
 ```c
 #include <stdio.h>
 #include <stdlib.h>
@@ -239,6 +249,7 @@ int main(int argc, char** argv) {
 ```
 
 ## 실습 4. 최대공약수 구하는 함수 작성
+
 ** 실습목표 **
 
 * C 언어에서 함수 작성 방법을 익힌다.
